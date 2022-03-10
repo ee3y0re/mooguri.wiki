@@ -1,5 +1,5 @@
 Welcome to the mooguri wiki!
 
-#mooguri Proposal
+# mooguri Proposal
 
  + [MVP List](https://github.com/ee3y0re/mooguri/wiki/MVP-List)
