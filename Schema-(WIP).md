@@ -1,4 +1,4 @@
-## user
+## `user`
 | Column Name       | Data Type   | Details                                  |
 | ------------------| ----------- | ---------------------------------------- |
 | `id`              | Integer     | null false, primary key, indexed, unique |
@@ -9,12 +9,11 @@
 | `created_at`      | String      | null false                               |
 | `updated_at`      | Integer     | null false                               |
 
-## products
+## `products`
 | Column Name       | Data Type   | Details                                  |
 | ----------------- | ----------- | -----------------------------------------|
 | `id`              | Integer     | null false, primary key, indexed, unique |
 | `product_name`    | String      | null false                               |
-| `picture_url`     | String      | null false, indexed, unique              |
 | `seller_id`       | Integer     | null false                               |
 | `description`     | Text        | null false                               |
 | `category`        | String      | null false                               |
