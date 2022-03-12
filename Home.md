@@ -4,3 +4,4 @@ Welcome to the mooguri wiki!
 
  + [MVP List](https://github.com/ee3y0re/mooguri/wiki/MVP-List)
  + [Schema](https://github.com/ee3y0re/mooguri/wiki/Schema)
+ + [Simple State](https://github.com/ee3y0re/mooguri/wiki/Simple-State)
