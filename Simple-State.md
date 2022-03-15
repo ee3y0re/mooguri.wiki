@@ -6,17 +6,17 @@
       1: {
         id: 1,
         username: "0reoC8kies",
-        email: "vanillabean@gmail.com",
+        email: "vanillabean@abbymail.com",
       },
       2: {
         id: 2,
         username: "StrawB3rrie5",
-        email: "iceyice@gmail.com",
+        email: "iceyice@abbymail.com",
       },
       3: {
         id: 3,
         username: "MonstrCookies123",
-        email: "smoothestsmoothie.gmail.com",
+        email: "smoothestsmoothie.abbymail.com",
       },
       4: {
         id: 4,
@@ -101,7 +101,7 @@
       },
       3: {
         id: 3,
-        body: "This was a gift for my mother's sister's husband's mom's sister's daughter's cousin. Loved this gift so much!",
+        body: "This was a gift for my mother's sister's husband's mom's sister's daughter's cousin. They loved this gift so much!",
         commenterId: 3,
         productId: 4,
       },
@@ -115,9 +115,9 @@
 
   },
   errors: {
-    login: ["Your username and/or password is invalid. Please try again."],
-    paymentForm: ['Please select a payment method.'],
-    reviewForm: ["Cannot submit a review without text."],
+    login: ["Please input the correct email and/or password."],
+    paymentForm: ['Please select a valid payment method.'],
+    reviewForm: ["Please complete the review before submitting."],
   },
   session: {
     currentUserId: 4
