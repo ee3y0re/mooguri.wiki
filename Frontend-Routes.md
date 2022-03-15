@@ -1,0 +1,14 @@
++ `/`
+  + `ProductIndex`
+    + `ProductIndexItem`
+      + `ReviewIndex`
++ `/login`
+  + `SessionForm`
++ `/signup`
+  + `SessionForm`
++ `/users/:userId`
+  + `ProfileComponent`
+  + `FavoriteItemsIndex`
++ `/review/new`
+  + `ReviewForm`
++ `/review/reviewId/edit`
