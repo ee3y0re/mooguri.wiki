@@ -1,4 +1,5 @@
 Welcome to the mooguri wiki!
+Cloning: [Etsy](https://www.etsy.com/)
 
 # mooguri Proposal
 
