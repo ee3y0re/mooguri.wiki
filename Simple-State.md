@@ -21,6 +21,7 @@
       4: {
         id: 4,
         username: "demoKUPO"
+        email: "moogleMoo@abbymail.com"
       }
     },
 
@@ -59,7 +60,7 @@
         category: "jewelry",
         seller_id: 2,
         availability: 36,
-        description: "Silver cubic zirconia with a clip on closure. Made of brass.",
+        description: "Silver cubic zirconia with a clip-on closure. Made of brass.",
       },
       5: {
         id: 5,
