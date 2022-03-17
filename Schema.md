@@ -13,7 +13,7 @@
 + index on `email, unique: true`
 + index on `session_token, unique: true`
 + `has_many sold_products`
-+ `has_many orders`
++ `has_many shopping_carts`
 + `has_many comments`
 
 ## `products`
@@ -32,17 +32,17 @@
 + `seller_id` references `user`
 + index on `seller_id`
 + `belongs_to seller`
-+ `has_many orders`
++ `has_many shopping_carts`
 + `has_many comments`
 
 ## `shopping_cart`
-| Column Name       | Data Type | Details                      |
-|-------------------|-----------|------------------------------|
-| `id`              | integer   | primary key, indexed, unique |
-| `buyer_id`        | integer   | foreign key, indexed         |
-| `product_id`      | integer   | foreign key, indexed         |
-| `created_at`      | datetime  |                              |
-| `updated_at`      | datetime  |                              |
+| Column Name       | Data Type | Details                           |
+|-------------------|-----------|-----------------------------------|
+| `id`              | integer   | primary key, indexed, unique      |
+| `buyer_id`        | integer   | foreign key, foreign key, indexed |
+| `product_id`      | integer   | foreign key, foreign key, indexed |
+| `created_at`      | datetime  |                                   |
+| `updated_at`      | datetime  |                                   |
 
 + `buyer_id` references `users`
 + `product_id` references `products`
@@ -56,8 +56,8 @@
 |----------------|-----------|----------------------------------------|
 | `id`           | integer   | not null, primary key, indexed, unique |
 | `body`         | text      | not null                               |
-| `reviewer_id`  | integer   | not null, indexed                      |
-| `product_id`   | integer   | not null, indexed                      |
+| `reviewer_id`  | integer   | not null, foreign key, indexed         |
+| `product_id`   | integer   | not null, foreign key, indexed         |
 | `created_at`   | datetime  | not null                               |
 | `updated_at`   | datetime  | not null                               |
 
