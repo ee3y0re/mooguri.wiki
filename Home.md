@@ -1,5 +1,5 @@
 Welcome to the mooguri wiki!
-Cloning: [Etsy](https://www.etsy.com/)
+Link to Live Site to be cloned: [Etsy](https://www.etsy.com/)
 
 # mooguri Proposal
 
