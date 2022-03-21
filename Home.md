@@ -1,5 +1,4 @@
-Welcome to the mooguri wiki!
-Link to Live Site to be cloned: [Etsy](https://www.etsy.com/)
+Welcome to the [mooguri](https://mooguri.herokuapp.com/#/) wiki!
 
 # mooguri Proposal
 
