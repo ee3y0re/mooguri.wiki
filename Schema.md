@@ -13,6 +13,21 @@ class Create<Plural Version of Table Name> < ActiveRecord::Migration[6.0]
   end
 end
 ```
+- Run `rails db:migrate` and check schema to make sure updates match
+- If there are errors, run a new migration with `rails db:migrate`
+- Add data to the model file like the following:
+```
+class SingularTableName < ApplicationRecord
+  validates :<key name assigned to data type>, <`presence: true` similar to `null: false`, <`uniqueness: true` similar to unique: true>
+
+  has_many <OR> belongs_to :<other table with relation>,
+    foreign_key: :<id belonging to other table>,
+    class_name: :<other table>
+end
+```
+- Make sure if there is table with association, the other half of the association bridge is made with the other table
+- Test model by running `rails c`, create an instance of the model, then save the instance by chaining `.save!`
+
 ## `users`
 | Column Name       | Data Type | Details                                |
 | ------------------| ----------| -------------------------------------- |
