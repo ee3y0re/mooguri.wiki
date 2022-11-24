@@ -1,3 +1,17 @@
+## Setup
+- `rails g controller <`api::` with plural form of table name>`
+- edit routes page like the following:
+```
+Rails.application.routes.draw do
+  namespace :api, defaults: { format: :json } do
+    resources :<table name> <can leave as is or add a comma then `only: [<methods to include>]` or `except:<methods to exclude>`>
+  end
+
+  root to: 'static_pages#root'
+end
+
+```
+
 ## HTML
 + `GET /` - `StaticPagesController#root`
 
