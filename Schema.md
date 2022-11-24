@@ -98,3 +98,15 @@ end
 + `belongs_to reviewer`
 + `belongs_to product`
 
+## `categories`
+| Column Name     | Data Type | Details                                |
+|-----------------|-----------|----------------------------------------|
+| `id`            | integer   | not null, primary key, indexed, unique |
+| `category_name` | text      | not null, unique                       |
+| `product_id`    | integer   | foreign key, indexed                   |
+| `created_at`    | datetime  | not null                               |
+| `updated_at`    | datetime  | not null                               |
+
++ `product_id` references `products`
++ index on `product_id`
++ `has_namy products`
