@@ -23,3 +23,7 @@
 + `POST /api/products/reviews/new` - creates a review
 + `PATCH /api/products/reviews/:id` - updates a review
 + `DELETE /api/products/reviews/:id` - deletes a review
+
+### `categories`
++ `GET /api/categories/` - show list of all categories on mooguri
++ `GET /api/categories/:id` - show list of all products associated with one category
