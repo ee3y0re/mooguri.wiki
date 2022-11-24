@@ -1,3 +1,18 @@
+## Set Up
+- `rails g model <SINGULAR NAME FOR TABLE>` to start creating the migration with timestamps creation line and model
+- Add to the migration table like so:
+```
+class Create<Plural Version of Table Name> < ActiveRecord::Migration[6.0]
+  def change
+    create_table :categories do |t|
+      t.<datatype> :<key name assigned to data type>, <`null: false` statement if requiring key>
+      t.timestamps
+    end
+
+    add_index <plural version of table name>, :<key name assigned to data type to be indexed>, <`unique: true` if wanting the table to not have repeated instances>
+  end
+end
+```
 ## `users`
 | Column Name       | Data Type | Details                                |
 | ------------------| ----------| -------------------------------------- |
