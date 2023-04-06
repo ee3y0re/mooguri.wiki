@@ -6,11 +6,15 @@
   - Add responsiveness
   - Make more modular
 ## Parts
-- "See MOO-re" module
-- Secondary Sample Products module
-- Footer
+- Splash page
+  - Add a loading spinner
+  - "See MOO-re" module
+  - Secondary Sample Products module
+  - Footer
 - Product Page
+  - Make every page transition start on the top of the page
 - Cart page
+  - Can we create a confetti animation upon checkout?
 
 # Future Notes
 - Categories - Dynamic retrieval of images
