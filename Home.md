@@ -1,4 +1,4 @@
-Welcome to the [mooguri](https://mooguri.herokuapp.com/#/) wiki!
+Welcome to the [mooguri](https://mooguri-00.fly.dev/#/) wiki!
 
 # mooguri Proposal
 
