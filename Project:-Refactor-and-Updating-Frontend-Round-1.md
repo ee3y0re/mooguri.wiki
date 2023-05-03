@@ -6,14 +6,12 @@
   - Add responsiveness
   - Make more modular
 ## Parts
-- [ ] Splash page
-  - Add a loading spinner
+- [x] Splash page
   - "See MOO-re" module
   - Secondary Sample Products module
   - Footer
 - [ ] Product Page
   - Make every page transition start on the top of the page
-- [ ] Footer
 - [ ] Loading States
   - [ ] Have placeholder blocks while page is loading
   - [ ] Refactor API to load faster
